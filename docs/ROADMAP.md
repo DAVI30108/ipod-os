@@ -6,6 +6,7 @@ The roadmap is deliberately evidence-driven. Dates are not promised; phases adva
 
 - [x] Create project repository and license.
 - [x] Add initial project documentation and contribution guidelines.
+- [x] Review the owner's Pulso360 and CineVerse repositories and record the findings in [REFERENCE_AUDIT.md](REFERENCE_AUDIT.md).
 - [ ] Confirm exact iPod model number and revision.
 - [ ] Gather reliable hardware references.
 - [ ] Review Rockbox and RepriseOS scope, supported hardware, architecture and licenses.
@@ -17,12 +18,14 @@ The roadmap is deliberately evidence-driven. Dates are not promised; phases adva
 
 - [ ] Choose language and UI/rendering approach.
 - [ ] Create a Linux build and run workflow.
-- [ ] Model click-wheel and button input as simulated events.
-- [ ] Implement a basic home screen and menu navigation.
-- [ ] Add automated navigation tests.
+- [ ] Define logical input events independent of keyboard or physical Click Wheel APIs.
+- [ ] Implement a deterministic menu stack, focus/selection behavior, and back/select actions.
+- [ ] Build a compact iPod-sized screen model and layout.
+- [ ] Add a platform-neutral rendering interface and Linux host renderer.
+- [ ] Add automated navigation and state-transition tests.
 - [ ] Document what the simulator does not emulate.
 
-**Exit criteria:** a reproducible prototype runs on Linux and its navigation behavior is covered by tests.
+**Exit criteria:** a reproducible prototype runs on Linux and its navigation behavior is covered by tests. The prototype must not claim to emulate unverified iPod hardware.
 
 ## Phase 2 — Feasibility and platform study
 
