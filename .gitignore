@@ -1,0 +1,47 @@
+# Build outputs
+/build/
+/out/
+/dist/
+/target/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Compiled objects and libraries
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Test and coverage outputs
+coverage/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# Local device dumps and potentially sensitive data
+device-dumps/
+firmware-dumps/
+backups/
