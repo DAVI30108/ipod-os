@@ -38,11 +38,15 @@ See [Hardware notes](docs/HARDWARE.md).
 
 | Path | Purpose |
 | --- | --- |
-| `docs/` | Project plan, hardware research, architecture, decisions and testing |
+| `docs/` | Project plan, hardware research, architecture, decisions, testing, and reference audit |
 | `src/` | Future source code, separated by responsibility |
 | `assets/` | Original project artwork, icons and themes |
 | `tests/` | Automated and manual test plans |
 | `tools/` | Safe host-side development utilities (when needed) |
+
+## Related project research
+
+The findings from reviewing the owner's Pulso360 and CineVerse repositories are recorded in [Reference audit](docs/REFERENCE_AUDIT.md). Pulso360 is an architectural reference only; its code is not being imported. CineVerse is not currently a core technical dependency.
 
 ## Current development environment
 
