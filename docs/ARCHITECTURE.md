@@ -49,3 +49,29 @@ Begin with a host-side prototype on Linux Mint. Select the language and renderin
 ## Architecture decision records
 
 Significant choices belong in [DECISIONS.md](DECISIONS.md), including alternatives considered, evidence, trade-offs, and the date of the decision.
+
+
+## Host prototype boundary
+
+The first executable increment follows [HOST_PROTOTYPE_SPEC.md](HOST_PROTOTYPE_SPEC.md). Its layers are:
+
+```text
+Keyboard adapter ─┐
+                  ├─> Logical input events -> Navigation controller -> Application state
+Future device adapter (not implemented) ┘                                  |
+                                                                           v
+Screen models -> Renderer interface -> Host renderer (window/canvas)
+```
+
+- The navigation controller receives semantic events such as `Scroll(delta)`, `SelectPressed`, `BackPressed` and `MenuPressed`; it does not receive raw keyboard keys.
+- The host keyboard adapter translates keys into those events. It is not a hardware driver.
+- The renderer consumes screen state or draw data and cannot mutate navigation state.
+- The initial logical canvas is 320 × 240, based on Apple's specification for the intended 120 GB model. The physical unit and revision remain unverified.
+- The host renderer is a development tool. It does not emulate the iPod LCD controller, SoC, memory, audio hardware, storage or boot process.
+- The first increment uses demonstration data and no real audio playback.
+
+## Upstream-informed constraints
+
+Rockbox demonstrates target-specific drivers and logical button codes; its Click Wheel driver handles circular position, direction, velocity and acceleration. RepriseOS demonstrates that memory budgets, cache/read-ahead, library import and boot integration are substantial platform concerns. These are architectural lessons, not code dependencies. See [UPSTREAM_RESEARCH.md](UPSTREAM_RESEARCH.md).
+
+The language, graphics library and future device runtime remain undecided. A small host build spike must establish the first two; device runtime decisions require hardware evidence.
