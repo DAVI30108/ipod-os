@@ -8,17 +8,21 @@ The roadmap is deliberately evidence-driven. Dates are not promised; phases adva
 - [x] Add initial project documentation and contribution guidelines.
 - [x] Review the owner's Pulso360 and CineVerse repositories and record the findings in [REFERENCE_AUDIT.md](REFERENCE_AUDIT.md).
 - [ ] Purchase/obtain the target iPod, then confirm exact model number and revision. (The owner has not purchased the device yet.)
-- [ ] Gather reliable hardware references.
-- [ ] Review Rockbox and RepriseOS scope, supported hardware, architecture and licenses.
-- [ ] Document backup and recovery options.
+- [x] Gather reliable public hardware references; see [UPSTREAM_RESEARCH.md](UPSTREAM_RESEARCH.md).
+- [x] Review Rockbox and RepriseOS scope, supported hardware, architecture and top-level license.
+- [x] Document upstream recovery claims and the fact that no recovery path has been verified on the not-yet-purchased unit.
+- [x] Specify the first host prototype in [HOST_PROTOTYPE_SPEC.md](HOST_PROTOTYPE_SPEC.md).
+- [ ] Purchase/obtain the target iPod, then confirm exact model number, board revision and physical condition.
 
-**Exit criteria:** target identity and research boundaries are documented; no physical-device write operations are required.
+**Research sub-block:** 4/4 documentation/research deliverables complete. This does not complete hardware identification or the entire Phase 0.
+
+**Exit criteria:** research boundaries and host prototype specification are documented. Exact unit identification and device-specific recovery remain blocked until the iPod is acquired; no physical-device write operations are required.
 
 ## Phase 1 — Host-side interface prototype
 
-- [ ] Choose language and UI/rendering approach.
-- [ ] Create a Linux build and run workflow.
-- [ ] Define logical input events independent of keyboard or physical Click Wheel APIs.
+- [ ] Run a small toolchain spike and choose language and UI/rendering approach.
+- [ ] Create a reproducible Linux build and run workflow.
+- [ ] Implement the logical input event model defined in [HOST_PROTOTYPE_SPEC.md](HOST_PROTOTYPE_SPEC.md), independent of keyboard or physical Click Wheel APIs.
 - [ ] Implement a deterministic menu stack, focus/selection behavior, and back/select actions.
 - [ ] Build a compact iPod-sized screen model and layout.
 - [ ] Add a platform-neutral rendering interface and Linux host renderer.
@@ -68,4 +72,4 @@ Potential features, subject to feasibility:
 
 ## Current priority
 
-**Do not start firmware replacement.** The next practical task is to identify the exact device and build a host-side menu prototype.
+**Do not start firmware replacement or device writes.** The upstream research and host prototype specification are documented. The next block is a toolchain proof-of-concept on Linux Mint, followed by implementation of logical input events and navigation. Device identification remains pending until the iPod is purchased.
