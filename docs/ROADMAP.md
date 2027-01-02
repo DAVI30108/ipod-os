@@ -1,13 +1,13 @@
 # Roadmap
 
-The roadmap is deliberately evidence-driven. Dates are not promised; phases advance when their exit criteria are met.
+The roadmap is deliberately evidence-driven. Dates are not promised; phases advance when their exit criteria are met. The mandatory workflow, status labels, progress-percentage rules and conversation handoff are defined in [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
 ## Phase 0 — Repository and research baseline
 
 - [x] Create project repository and license.
 - [x] Add initial project documentation and contribution guidelines.
 - [x] Review the owner's Pulso360 and CineVerse repositories and record the findings in [REFERENCE_AUDIT.md](REFERENCE_AUDIT.md).
-- [ ] Confirm exact iPod model number and revision.
+- [ ] Purchase/obtain the target iPod, then confirm exact model number and revision. (The owner has not purchased the device yet.)
 - [ ] Gather reliable hardware references.
 - [ ] Review Rockbox and RepriseOS scope, supported hardware, architecture and licenses.
 - [ ] Document backup and recovery options.
