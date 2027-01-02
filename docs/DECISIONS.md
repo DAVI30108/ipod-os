@@ -30,3 +30,13 @@ This file records decisions that affect the direction of iPod OS. New decisions 
 - **Reasoning:** The Pulso360 architecture is relevant, but its Xbox-specific layouts and platform output are not directly applicable to the iPod. Its code reuse permissions also need to be clarified before any copying. The iPod's display and Click Wheel require a distinct interaction design.
 - **Consequences:** The first prototype will define logical input events, menu/navigation state, screen models, a compact layout, and a host renderer. Device audio/storage/driver work remains deferred until hardware research establishes feasibility.
 - **Reference:** [Reference audit](REFERENCE_AUDIT.md).
+
+
+## D-004 — Adopt an explicit project status and handoff process
+
+- **Status:** Accepted
+- **Date:** 2027-01-02
+- **Decision:** Use [PROJECT_STATUS.md](PROJECT_STATUS.md) as the operational status and continuity document for iPod OS.
+- **Context:** The project may span multiple conversations and must distinguish planning, implementation, host validation and eventual device validation. The target iPod has not yet been purchased.
+- **Reasoning:** A maintained handoff, explicit status labels, measurable phase progress and mandatory live-repository audits reduce duplicated work and prevent unsupported compatibility claims.
+- **Consequences:** Every substantial work block must reconcile the status file with the live repository, update relevant documentation and report only evidence-backed progress. No overall completion percentage will be published; bounded workstream percentages must state their denominator and scope.
