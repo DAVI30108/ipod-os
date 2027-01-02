@@ -19,7 +19,7 @@ O objetivo de produto é construir uma experiência nativa, organizada e centrad
 - Desenvolver primeiro uma aplicação/protótipo executável no Linux, sem depender de um iPod físico.
 - Separar lógica, interface, navegação, domínio musical e serviços de plataforma.
 - Usar eventos lógicos de entrada para simular Click Wheel e botões.
-- Pesquisar Rockbox, RepriseOS e documentação técnica antes de decidir o caminho de execução no dispositivo.
+- Pesquisar Rockbox, RepriseOS e documentação técnica antes de decidir o caminho de execução no dispositivo. A primeira revisão está registrada em [UPSTREAM_RESEARCH.md](UPSTREAM_RESEARCH.md).
 - Só definir integração de hardware após identificar o aparelho real e validar a viabilidade técnica.
 - Preservar dados e possibilidade de recuperação; não realizar gravações no dispositivo durante a fase de pesquisa/protótipo.
 
@@ -30,6 +30,7 @@ O objetivo de produto é construir uma experiência nativa, organizada e centrad
 - Capacidade de armazenamento não identifica sozinha a revisão, placa, CPU, memória ou cadeia de boot.
 - Nenhum código executável do iPod OS, firmware, bootloader ou driver foi validado no dispositivo.
 - O protótipo Linux, quando existir, provará apenas o comportamento implementado e testado no host.
+- A especificação do primeiro protótipo está em [HOST_PROTOTYPE_SPEC.md](HOST_PROTOTYPE_SPEC.md); ainda não existe implementação executável.
 
 ## 2. Fonte de verdade e auditoria obrigatória
 
@@ -166,15 +167,16 @@ Regras:
 - Pesquisa, protótipo, integração e validação física devem ter métricas separadas.
 - Se não houver uma contagem útil, usar estados textuais em vez de inventar porcentagem.
 
-### Retrato inicial em 2027-01-02
+### Retrato atualizado em 2027-01-02
 
 | Área | Estado | Progresso mensurável |
 |---|---|---|
 | Base documental e estrutura inicial | Implementada como scaffold | 3/3 entregas iniciais documentais/estrutura concluídas; não representa software funcional |
-| Pesquisa de hardware | Em pesquisa / bloqueada pela ausência do aparelho para identificação direta | Sem percentual confiável |
-| Protótipo host | Planejado | 0/8 critérios da Fase 1 implementados e validados |
+| Pesquisa upstream e especificação host | Concluída como bloco documental | 4/4 entregas do sub-bloco de pesquisa/especificação; não inclui identificação física nem execução de código |
+| Identificação da unidade | Bloqueada até a compra | Sem percentual confiável |
+| Protótipo host — Fase 1 | Especificado, ainda não implementado | 0/8 critérios de aceitação implementados e validados |
 | Integração com iPod | Não iniciada | Não aplicável |
-| Firmware/bootloader | Fora do escopo atual | Não aplicável |
+| Firmware/bootloader | Sem decisão e fora do escopo atual | Não aplicável |
 | Recursos de biblioteca e áudio | Planejados, sem implementação funcional no iPod OS | Não aplicável |
 
 O “3/3” acima mede somente o bloco de preparação inicial do repositório, não a conclusão da Fase 0 nem do produto. O checklist canônico e seus critérios permanecem no [ROADMAP.md](ROADMAP.md).
@@ -190,6 +192,8 @@ Este inventário é um retrato inicial. Auditar os arquivos vivos antes de mudar
 - Estrutura de diretórios preparada para core, UI, navegação, áudio, armazenamento, drivers e plataforma.
 - Diretórios de código ainda são scaffolding/README placeholders; não equivalem a módulos implementados.
 - Auditoria de Pulso360 e CineVerse documentada em `docs/REFERENCE_AUDIT.md`.
+- Pesquisa técnica inicial de Rockbox, RepriseOS e especificações Apple documentada em `docs/UPSTREAM_RESEARCH.md`.
+- Especificação do protótipo host documentada em `docs/HOST_PROTOTYPE_SPEC.md`.
 
 ### Código e recursos executáveis
 
@@ -203,7 +207,7 @@ Este inventário é um retrato inicial. Auditar os arquivos vivos antes de mudar
 ### Hardware e ambiente
 
 - O usuário ainda vai comprar o iPod; não existe dispositivo físico disponível.
-- O alvo inicialmente pretendido é descrito como iPod Classic de 120 GB, mas a revisão exata é desconhecida.
+- O alvo pretendido é um iPod Classic de 120 GB; a Apple identifica esse modelo como A1238 (setembro de 2008), mas a unidade ainda não foi comprada e a revisão física não foi verificada.
 - Linux Mint é o ambiente de desenvolvimento pretendido; confirmar versão, máquina e ferramentas ao iniciar o bloco de build.
 - Nenhum backup de iPod ou procedimento de recuperação foi testado, pois o aparelho ainda não foi adquirido.
 
@@ -212,15 +216,16 @@ Este inventário é um retrato inicial. Auditar os arquivos vivos antes de mudar
 O plano detalhado e seus critérios de saída ficam em [ROADMAP.md](ROADMAP.md). Ordem recomendada:
 
 1. Fechar a metodologia, documentação de status e continuidade.
-2. Pesquisar Rockbox, RepriseOS e fontes técnicas do iPod Classic; registrar evidências, limites e licenças.
-3. Comparar linguagem, build e renderer para um protótipo pequeno no Linux.
-4. Especificar eventos lógicos e regras de navegação.
-5. Implementar menu/navigation e testes unitários no host.
-6. Implementar modelos de tela, layout compacto e renderer host.
-7. Prototipar modelos de biblioteca e estado de reprodução com dados de teste, sem alegar áudio real no iPod.
-8. Após a compra, identificar o hardware e reavaliar a viabilidade de runtime/firmware.
-9. Só então decidir se o projeto será uma aplicação sobre firmware existente, firmware alternativo, extensão ou substituição mais profunda.
-10. Integrar recursos de dispositivo de forma incremental, com testes e recuperação documentados.
+2. Pesquisa inicial de Rockbox, RepriseOS e especificações Apple registrada em [UPSTREAM_RESEARCH.md](UPSTREAM_RESEARCH.md).
+3. Especificação inicial do protótipo host registrada em [HOST_PROTOTYPE_SPEC.md](HOST_PROTOTYPE_SPEC.md).
+4. Executar prova de toolchain/build e escolher linguagem e renderer para o host.
+5. Implementar eventos lógicos e regras de navegação.
+6. Implementar menu/navigation e testes unitários no host.
+7. Implementar modelos de tela, layout compacto e renderer host.
+8. Prototipar modelos de biblioteca e estado de reprodução com dados de teste, sem alegar áudio real no iPod.
+9. Após a compra, identificar o hardware e reavaliar a viabilidade de runtime/firmware.
+10. Só então decidir se o projeto será uma aplicação sobre firmware existente, firmware alternativo, extensão ou substituição mais profunda.
+11. Integrar recursos de dispositivo de forma incremental, com testes e recuperação documentados.
 
 A ordem pode mudar se a auditoria revelar um bloqueio técnico ou uma oportunidade fundamentada. Registrar a justificativa em [DECISIONS.md](DECISIONS.md).
 
