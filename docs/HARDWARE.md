@@ -2,9 +2,9 @@
 
 ## Initial target
 
-The project owner reports an Apple iPod Classic with 120 GB capacity. This is a starting description, not a complete hardware identification.
+The project owner intends to purchase an Apple iPod Classic with 120 GB capacity, but has not bought it yet. This is a target description, not an identification of a physical unit.
 
-A 120 GB iPod Classic is commonly associated with the 2008 Classic revision often called "6.5th generation" or "Classic 2G" in community discussions. Naming conventions vary, so the project must record the actual model number and corroborating evidence rather than rely on generation labels.
+Apple's support documentation identifies the 120 GB iPod classic as model A1238, introduced in September 2008. Community sources often call this 6.5G/Classic 2G, but Apple does not use that generation label in the official model-identification page. The unit must be checked after purchase; do not rely on a seller's title or capacity alone. See [UPSTREAM_RESEARCH.md](UPSTREAM_RESEARCH.md).
 
 ## Required identification record
 
@@ -26,7 +26,7 @@ Do not publish serial numbers, account details, or other unique identifiers.
 | --- | --- |
 | CPU / SoC | Architecture, instruction set, clock, documented toolchain |
 | RAM | Available memory and known constraints |
-| Display | Resolution, color depth, controller/interface, refresh behavior |
+| Display | Apple documents 320 × 240 for the intended 120 GB model; confirm panel/revision, color depth, controller/interface and refresh behavior on the actual unit |
 | Input | Click wheel, center button, hold switch and event semantics |
 | Storage | Disk interface, partition layout, filesystem and safe access method |
 | Audio | Codec/DAC, supported formats, output path and control interface |
@@ -60,4 +60,4 @@ For each observation, include:
 
 ## Research references
 
-Start with official Apple support documentation for identifying and handling iPod models, and the documentation and source code of established community projects such as Rockbox. Record exact URLs, access dates, relevant model support, and license terms in the research notes before relying on a claim.
+See [UPSTREAM_RESEARCH.md](UPSTREAM_RESEARCH.md) for the dated review of Apple specifications, Rockbox and RepriseOS, including compatibility boundaries, architecture, licenses and recovery caveats.
