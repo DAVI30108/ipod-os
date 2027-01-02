@@ -7,7 +7,6 @@ The roadmap is deliberately evidence-driven. Dates are not promised; phases adva
 - [x] Create project repository and license.
 - [x] Add initial project documentation and contribution guidelines.
 - [x] Review the owner's Pulso360 and CineVerse repositories and record the findings in [REFERENCE_AUDIT.md](REFERENCE_AUDIT.md).
-- [ ] Purchase/obtain the target iPod, then confirm exact model number and revision. (The owner has not purchased the device yet.)
 - [x] Gather reliable public hardware references; see [UPSTREAM_RESEARCH.md](UPSTREAM_RESEARCH.md).
 - [x] Review Rockbox and RepriseOS scope, supported hardware, architecture and top-level license.
 - [x] Document upstream recovery claims and the fact that no recovery path has been verified on the not-yet-purchased unit.
