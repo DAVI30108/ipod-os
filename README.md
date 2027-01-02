@@ -23,7 +23,7 @@ An open-source research and development project exploring an alternative softwar
 
 The first target is an Apple iPod Classic reported as **120 GB**. Capacity alone is not enough to identify the exact board and revision. The exact model number, hardware revision, storage type, display, click wheel, and boot/recovery behavior must be recorded before device-specific work begins.
 
-See [Hardware notes](docs/HARDWARE.md).
+See [Hardware notes](docs/HARDWARE.md). The owner has not purchased the device yet; hardware-specific inspection and testing are therefore pending.
 
 ## Development approach
 
@@ -43,6 +43,10 @@ See [Hardware notes](docs/HARDWARE.md).
 | `assets/` | Original project artwork, icons and themes |
 | `tests/` | Automated and manual test plans |
 | `tools/` | Safe host-side development utilities (when needed) |
+
+## Project status and continuity
+
+Read [PROJECT_STATUS.md](docs/PROJECT_STATUS.md) before planning or changing the project. It defines the development methodology, status labels, evidence-based progress reporting, validation rules and handoff procedure for future conversations.
 
 ## Related project research
 
