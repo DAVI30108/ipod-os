@@ -23,12 +23,12 @@ An open-source research and development project exploring an alternative softwar
 
 The first target is an Apple iPod Classic reported as **120 GB**. Capacity alone is not enough to identify the exact board and revision. The exact model number, hardware revision, storage type, display, click wheel, and boot/recovery behavior must be recorded before device-specific work begins.
 
-See [Hardware notes](docs/HARDWARE.md). The owner has not purchased the device yet; hardware-specific inspection and testing are therefore pending.
+See [Hardware notes](docs/HARDWARE.md). The owner has not purchased the device yet; hardware-specific inspection and testing are therefore pending. The current upstream research is documented in [UPSTREAM_RESEARCH.md](docs/UPSTREAM_RESEARCH.md).
 
 ## Development approach
 
 1. **Identify the hardware** — collect model and revision information and establish a safe recovery plan.
-2. **Study existing work** — review Rockbox, RepriseOS and other relevant open-source projects, their licenses, supported devices, and technical limitations.
+2. **Study existing work** — review Rockbox, RepriseOS and other relevant open-source projects, their licenses, supported devices, and technical limitations. See [upstream research](docs/UPSTREAM_RESEARCH.md).
 3. **Build a host-side prototype** — develop and test navigation and interface behavior on Linux before connecting to the iPod.
 4. **Validate feasibility** — investigate boot chain, CPU, memory, display, input, storage, and audio paths using documented evidence.
 5. **Integrate incrementally** — only after the target and recovery process are understood.
@@ -46,7 +46,7 @@ See [Hardware notes](docs/HARDWARE.md). The owner has not purchased the device y
 
 ## Project status and continuity
 
-Read [PROJECT_STATUS.md](docs/PROJECT_STATUS.md) before planning or changing the project. It defines the development methodology, status labels, evidence-based progress reporting, validation rules and handoff procedure for future conversations.
+Read [PROJECT_STATUS.md](docs/PROJECT_STATUS.md) before planning or changing the project. It defines the development methodology, status labels, evidence-based progress reporting, validation rules and handoff procedure for future conversations. The first Linux prototype is specified in [HOST_PROTOTYPE_SPEC.md](docs/HOST_PROTOTYPE_SPEC.md).
 
 ## Related project research
 
